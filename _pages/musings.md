@@ -7,7 +7,7 @@ author_profile: true
 
 {% include base_path %}
 
-Welcome to my cozy little corner! This is where the equations take a break and the random stuff I love comes out to play: a bit of art, a few clicks, some music, and maybe a mini blog when the mood strikes. Stay a while and look around!
+Welcome to my cozy little corner! This is where the random stuff I love comes out to play: a bit of art, a few clicks, some music, and maybe a mini blog when the mood strikes. No plan, no order, just little things that make me happy.
 
 <div class="musings">
 {% for item in site.data.musings %}
