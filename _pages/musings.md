@@ -7,7 +7,7 @@ author_profile: true
 
 {% include base_path %}
 
-A small corner for the things I love outside of research. I will keep adding to it.
+Welcome to my cozy little corner! This is where the equations take a break and the random stuff I love comes out to play: a bit of art, a few clicks, some music, and maybe a mini blog when the mood strikes. Stay a while and look around!
 
 <div class="musings">
 {% for item in site.data.musings %}
