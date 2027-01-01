@@ -1,0 +1,9 @@
+# Pictures on the Musings page, newest first.
+# To add one: put the picture in images/musings/, then copy the four lines
+# below, paste them above the first entry, and change the text.
+# "alt" describes the picture for people who can't see it.
+
+- image: heisenberg-drawing.jpg
+  title: "Heisenberg"
+  caption: "My drawing of the Heisenberg character from the web series Breaking Bad, 2020."
+  alt: "Pencil drawing of Heisenberg, a bald man with glasses and a goatee, staring straight ahead"
