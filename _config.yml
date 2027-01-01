@@ -20,14 +20,14 @@ repository               : "arnabroy97/arnabroy97.github.io"
 # Site Author
 author:
   # Biographic information
-  avatar           : "AR2.png"
+  avatar           : "arnab-roy.jpg"
   name             : "Arnab Roy"
   pronouns         :        # example: "he/him"
-  bio              : "Interested in how Mechanics and geometry govern pattern formation in living systems"
+  bio              : "Interested in how mechanics and geometry govern pattern formation in living systems"
   location         : "Merced, California"
-  employer         : "University of California Merced"
+  employer         : "UC Merced"
   uri              :        # URL
-  email            : "arnab.phy1@gmail.com"
+  email            : "aroy14@ucmerced.edu"
 
   # Academic websites
   academia         :
@@ -62,7 +62,7 @@ author:
   keybase          :
   instagram        :
   lastfm           :
-  linkedin         : "https://www.linkedin.com/in/arnab-roy-509239104/"
+  linkedin         : "arnab-roy-509239104"   # username only, the site adds the rest
   mastodon         :
   medium           :
   pinterest        :
@@ -177,6 +177,14 @@ exclude:
   - Capfile
   - config
   - Dockerfile
+  - docker-compose.yaml
+  - CONTRIBUTING.md
+  - markdown_generator
+  - scripts
+  - talkmap
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - talkmap.py
   - Gemfile
   - Gruntfile.js
   - gulpfile.js

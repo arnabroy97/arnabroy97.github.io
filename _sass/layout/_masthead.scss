@@ -65,3 +65,123 @@
     font-weight: 700;
   }
 }
+/* Tighter menu on small laptops, so that all items stay visible */
+@media (min-width: 925px) and (max-width: 1279px) {
+  .masthead__menu-item {
+    font-size: 16px;
+
+    &--lg {
+      padding-right: 0.5em;
+    }
+  }
+
+  .greedy-nav .visible-links a {
+    margin: 0 0.6rem;
+  }
+}
+
+/* Keep the footer below the sidebar on short pages */
+@media (min-width: 925px) {
+  #main {
+    min-height: 700px;
+  }
+}
+
+/* Home page: large photo, welcome text, and links below */
+.page:has(.home-hero) {
+  float: none;
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.home-hero {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.5em;
+  align-items: center;
+}
+
+.home-photo {
+  flex: 0 0 auto;
+  width: 360px;
+  max-width: 100%;
+  margin: 0 auto;
+  border-radius: 12px;
+}
+
+.home-intro {
+  flex: 1 1 380px;
+  min-width: 0;
+}
+
+.home-welcome {
+  margin: 0 0 0.1em;
+  font-size: 3.4em;
+  line-height: 1;
+}
+
+.page__content .home-theme {
+  margin: 0 0 1em;
+  font-size: 1.5em;
+  line-height: 1.25;
+  font-weight: 600;
+}
+
+.page__content .home-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6em 1.8em;
+  margin: 2em 0 0;
+  padding: 1em 0;
+  border-top: 1px solid var(--global-border-color);
+  border-bottom: 1px solid var(--global-border-color);
+  list-style: none;
+
+  li {
+    margin: 0;
+  }
+
+  a {
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+}
+
+@media (max-width: 600px) {
+  .home-hero {
+    gap: 1.5em;
+  }
+
+  .home-photo {
+    width: 280px;
+  }
+
+  .home-intro {
+    flex-basis: 100%;
+  }
+}
+
+/* Heading font. Delete this block to go back to the standard font. */
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../webfonts/fraunces-latin-600-normal.woff2") format("woff2");
+}
+
+.home-welcome,
+.page__content .home-theme,
+.page__title,
+.page__content h2,
+#main .archive > h1,
+#main .archive > h2 {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 600;
+}
