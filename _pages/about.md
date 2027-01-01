@@ -30,7 +30,7 @@ I am pursuing my PhD in the BioSoft Theory Group with **Prof. Kinjal Dasbiswas**
 
 ## A little about me
 
-I was born and brought up in the historic town of Chinsurah, in the Hooghly district of West Bengal, India, where I attended Hooghly Collegiate School.
+I was born and brought up in the historic town of Chinsurah, in the Hooghly district of West Bengal, India. I went to Hooghly Collegiate School, a heritage school more than 200 years old, which I still hold dear for nourishing my earliest curiosity and love of learning.
 
 Beyond science, I am an avid reader of crime thriller novels and story books, and I love watching cricket and soccer. I also enjoy cooking and trying new food, hiking, watching mystery thriller shows and learning new skills.
 
