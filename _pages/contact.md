@@ -11,7 +11,7 @@ author_profile: true
 Graduate Student Researcher, Department of Physics<br>
 Office: 238D, ACS building<br>
 University of California, Merced<br>
-Merced, California
+CA 95343
 
 **Email:** [{{ site.author.email }}](mailto:{{ site.author.email }})
 
