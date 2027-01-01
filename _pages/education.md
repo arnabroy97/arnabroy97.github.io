@@ -12,7 +12,7 @@ Degrees and research positions
 **PhD in Physics**, University of California, Merced<br>
 Fall 2022 – present<br>
 Advisor: Dr. Kinjal Dasbiswas<br>
-CGPA: 3.945/4.0
+CGPA: 3.953/4.0
 
 **Junior Research Fellow (Project)**, Indian Institute of Science Education and Research (IISER) Kolkata<br>
 2020 – 2022<br>

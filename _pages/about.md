@@ -12,9 +12,9 @@ hide_title: true
 <h1 class="home-welcome">Welcome!</h1>
 <p class="home-theme">Mechanics of Soft and Living Matter</p>
 
-I’m **Arnab Roy**, a graduate student researcher in physics at the **University of California, Merced**. I use theory and computation to explore how mechanics, geometry and active forces give living systems their shape and organization.
+I’m Arnab Roy, a graduate student researcher in physics at the **University of California, Merced**. I use theory and computation to explore how mechanics, geometry and active forces give living systems their shape and organization.
 
-I am pursuing my PhD in the **BioSoft Theory Group** with **Prof. Kinjal Dasbiswas**. Before this, I worked with **Dr. Dipjyoti Das** in the Theoretical and Physical Biology Group at **IISER Kolkata**, and completed my **BS-MS** at **IISER Bhopal**. You can read more about my work on the [Research]({{ site.url }}/research/) page.
+I am pursuing my PhD in the BioSoft Theory Group with **Prof. Kinjal Dasbiswas**. Before this, I worked with **Dr. Dipjyoti Das** in the Theoretical and Physical Biology Group at IISER Kolkata, and completed my BS-MS at IISER Bhopal. You can read more about my work on the [Research]({{ site.url }}/research/) page.
 
 </div>
 </div>
@@ -30,7 +30,7 @@ I am pursuing my PhD in the **BioSoft Theory Group** with **Prof. Kinjal Dasbisw
 
 ## A little about me
 
-I was born and brought up in the historic town of **Chinsurah**, in the Hooghly district of West Bengal, India.
+I was born and brought up in the historic town of Chinsurah, in the Hooghly district of West Bengal, India.
 
 Beyond science, I am an avid reader of crime thriller novels and story books, and I love watching cricket and soccer. I also enjoy cooking and trying new food, hiking, watching mystery thriller shows and learning new skills.
 
