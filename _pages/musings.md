@@ -7,7 +7,7 @@ author_profile: true
 
 {% include base_path %}
 
-Welcome to my cozy little corner! This is where the random stuff I love comes out to play: a bit of art, a few clicks, some music, and maybe a mini blog when the mood strikes. No plan, no order, just little things that make me happy.
+Welcome to my cozy little corner! This is where the random stuff I love comes out to play: a bit of art, a few clicks, pictures of my favorite cricket or soccer players, some music, or maybe a mini blog when the mood strikes. No plan, no order, just little things that make me happy.
 
 <div class="musings">
 {% for item in site.data.musings %}
