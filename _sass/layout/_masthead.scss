@@ -188,7 +188,7 @@
 
 /* Musings page: one picture sits on its own, more pictures form columns. */
 .musings {
-  columns: 2 300px;
+  columns: 3 240px;
   column-gap: 2em;
   margin-top: 1.5em;
 
@@ -200,7 +200,7 @@
 
   .musing:only-child {
     column-span: all;
-    max-width: 560px;
+    max-width: 340px;
   }
 
   img {
@@ -215,10 +215,5 @@
     font-family: inherit;
     font-size: 0.9em;
     line-height: 1.5;
-  }
-
-  figcaption strong {
-    display: block;
-    font-size: 1.1em;
   }
 }
